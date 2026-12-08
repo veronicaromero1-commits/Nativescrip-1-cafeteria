@@ -1,0 +1,8 @@
+<ActionBar [title]="bebida?.nombre || 'Detalle de bebida'"></ActionBar>
+
+<StackLayout padding="16" *ngIf="bebida">
+  <Label [text]="bebida.nombre" fontSize="22" fontWeight="bold" marginBottom="6"></Label>
+  <Label [text]="'Categoría: ' + bebida.categoria" fontSize="15" marginBottom="6"></Label>
+  <Label [text]="'Precio: $' + bebida.precio" fontSize="16" fontWeight="bold" marginBottom="10"></Label>
+  <Label [text]="bebida.descripcion" fontSize="15" textWrap="true"></Label>
+</StackLayout>
