@@ -1,0 +1,15 @@
+<ActionBar title="Menú Cafetería"></ActionBar>
+
+<StackLayout padding="12">
+  <Label *ngIf="avisoPlataforma" [text]="avisoPlataforma" fontWeight="bold" marginBottom="10"></Label>
+
+  <ListView [items]="bebidas">
+    <ng-template let-bebida="item">
+      <StackLayout padding="10" borderBottomWidth="1" borderColor="#E0E0E0">
+        <Label [text]="bebida.nombre" fontSize="18" fontWeight="bold"></Label>
+        <Label [text]="bebida.categoria + ' • $' + bebida.precio" fontSize="14"></Label>
+        <Label [text]="bebida.descripcion" fontSize="13" textWrap="true"></Label>
+      </StackLayout>
+    </ng-template>
+  </ListView>
+</StackLayout>
